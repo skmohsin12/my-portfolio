@@ -7,6 +7,8 @@ import Navbar from './components/Navbar'
 import Projects from './components/Projects'
 import Skills from './components/Skills'
 
+
+// Portfolio-app
 export default function App() {
   return (
     <div className="min-h-svh bg-ink font-sans text-cream antialiased">
