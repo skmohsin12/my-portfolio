@@ -37,8 +37,8 @@ export default function Hero() {
               className="rise mt-4 max-w-xl text-base leading-relaxed text-mute"
               style={{ animationDelay: '230ms' }}
             >
-              Nearly five years of this. Most recently at MJB Technology Solutions, and before that at
-              Rysun Labs.
+              More than five years of this. Most recently at MJB Technology Solutions, with earlier
+              roles at Rysun Labs and Umitas Technologies.
             </p>
             <div className="rise mt-8 flex flex-wrap gap-3" style={{ animationDelay: '280ms' }}>
               <a
@@ -82,7 +82,7 @@ export default function Hero() {
             <div className="relative">
               <div className="flex items-center justify-between gap-4 text-[11px] font-semibold tracking-[0.18em] text-mute uppercase">
                 <span>In practice</span>
-                <span className="text-copper">2022 — 2026</span>
+                <span className="text-copper">2021 — 2026</span>
               </div>
               <p className="mt-6 font-display text-3xl leading-tight font-semibold text-cream sm:text-4xl">
                 What I usually <span className="italic text-copper">own</span>
@@ -97,11 +97,11 @@ export default function Hero() {
               </ul>
               <div className="mt-8 grid grid-cols-2 gap-3 border-t border-line pt-6">
                 <div>
-                  <p className="font-display text-4xl font-semibold text-cream">4.8</p>
+                  <p className="font-display text-4xl font-semibold text-cream">5+</p>
                   <p className="mt-1 text-xs tracking-[0.14em] text-mute uppercase">Years building</p>
                 </div>
                 <div>
-                  <p className="font-display text-4xl font-semibold text-cream">2</p>
+                  <p className="font-display text-4xl font-semibold text-cream">3</p>
                   <p className="mt-1 text-xs tracking-[0.14em] text-mute uppercase">Product teams</p>
                 </div>
               </div>
