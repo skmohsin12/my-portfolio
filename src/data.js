@@ -57,7 +57,7 @@ export const about = {
   paragraphs: [
     'Most of the products I have worked on are awkward in a useful way. More than one company on the same platform. Roles that must not leak into each other. A person in the field who needs the status now, not at the end of the day. I like that kind of software. The screen is only half of it.',
     'At MJB Technology Solutions I built applications from an empty repository: React and Next.js for the interface, Node and Express for the API, and PostgreSQL, MySQL, or MongoDB depending on the data. Around the happy path I wired the things that usually get postponed — JWT and role checks, documents on AWS S3, mail with SendGrid or Nodemailer, texts with Twilio, live updates with Socket.io, and a Docker plus GitHub Actions path so a release was a script and not a memory test.',
-    'Rysun Labs, formerly Krish Compusoft Services, was where I learned to be careful with the interface itself. React applications, components meant to be shared, and bugs that sat between a screen and a REST API. I was in the Scrum meetings with the client, which is a good place to find out that a clever component was solving the wrong request. These days I also keep Cursor, Claude, ChatGPT, and Gemini in the loop, mostly so repetitive code takes less of the day. They draft. I still decide.',
+    'Rysun Labs, formerly Krish Compusoft Services, was where I learned to be careful with the interface itself. React applications, components meant to be shared, and bugs that sat between a screen and a REST API. I was in the Scrum meetings with the client, which is a good place to find out that a clever component was solving the wrong request. Before that, at Umitas Technologies, the work was closer to the design: mockups became React screens, and those screens had to fetch real data and stay in step with it. These days I also keep Cursor, Claude, ChatGPT, and Gemini in the loop, mostly so repetitive code takes less of the day. They draft. I still decide.',
   ],
   principles: [
     {
@@ -212,6 +212,18 @@ export const experiences = [
       'Sat with clients in Scrum to pin down requirements, order the work, and decide what a sprint could actually hold.',
     ],
   },
+  {
+    role: 'Software Engineer',
+    company: 'Umitas Technologies Pvt. Ltd.',
+    dates: 'Feb 2021 — Apr 2022',
+    summary: 'The first stretch of professional work: a design in, a working React screen out, and the API behind it.',
+    stack: 'React · React Bootstrap · HTML · CSS',
+    points: [
+      'Turned wireframes and mockups into responsive screens with React, React Bootstrap, HTML, and CSS, and checked that they held up across browsers.',
+      'Pulled repeated interface pieces into shared React components so the next feature did not start from an empty file.',
+      'Connected those screens to backend APIs, including the fetch itself and the state that kept the page in step with the response.',
+    ],
+  },
 ]
 
 export const sections = {
@@ -230,7 +242,7 @@ export const sections = {
   experience: {
     index: '04',
     kicker: 'Experience',
-    title: 'Two teams, the same kind of care.',
+    title: 'Three teams, the same kind of care.',
     text: 'From interface bugs to full platforms, with a preference for software other people can rely on.',
   },
   contact: {
